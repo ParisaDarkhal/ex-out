@@ -1,0 +1,1 @@
+/* # serverless endpoint: start job (detection + inpaint) */

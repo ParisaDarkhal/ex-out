@@ -36,3 +36,27 @@ next-env.d.ts
 .env.example
 .env.local
 .env
+
+# Dependencies
+node_modules
+
+# Production build
+dist
+.vercel
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Editor directories
+.vscode
+.idea
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
