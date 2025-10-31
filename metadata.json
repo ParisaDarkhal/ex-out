@@ -1,0 +1,5 @@
+{
+  "name": "Unpair — Remove a Person from Photos",
+  "description": "An intelligent photo editing tool that allows users to upload a reference face and multiple photos, then automatically detects and removes that person from all uploaded images using Google Gemini.",
+  "requestFramePermissions": []
+}

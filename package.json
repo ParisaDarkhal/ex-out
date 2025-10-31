@@ -1,26 +1,22 @@
 {
-  "name": "unpair",
-  "version": "0.1.0",
+  "name": "unpair-—-remove-a-person-from-photos",
   "private": true,
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview",
-    "api": "vercel dev --listen 3001"
+    "preview": "vite preview"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.2.0",
-    "axios": "^1.13.1",
-    "google-auth-library": "^10.5.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "uuid": "^9.0.0"
+    "@google/genai": "^1.26.0",
+    "react-dom": "^19.2.0",
+    "react": "^19.2.0"
   },
   "devDependencies": {
-    "@types/react": "^18.2.0",
-    "@types/react-dom": "^18.2.0",
-    "esbuild": "^0.19.2",
-    "typescript": "^5.4.2",
-    "vite": "^5.0.0"
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
   }
 }
