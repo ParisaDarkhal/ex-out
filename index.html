@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExOut - Own Your Memories</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Sticky Navbar -->
+    <header class="navbar-header" id="navbar">
+        <div class="container navbar-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                <span class="logo-text">Ex<span class="highlight">Out</span></span>
+            </a>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="#how-it-works" class="nav-link">Features</a></li>
+                    <li class="nav-item"><a href="#subscribe" class="nav-link">Subscribe</a></li>
+                </ul>
+                <div class="nav-cta-mobile">
+                    <a href="#try-now" class="btn btn-primary btn-full">Try Now</a>
+                </div>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle Night/Light Mode">
+                    <i class="fa-solid fa-sun icon-sun"></i>
+                    <i class="fa-solid fa-moon icon-moon"></i>
+                </button>
+
+                <a href="#try-now" class="btn btn-primary nav-cta-desktop">Try Now</a>
+
+                <!-- Mobile & Tablet Hamburger Button -->
+                <button id="hamburger" class="hamburger" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Overlay for mobile menu -->
+    <div id="navOverlay" class="nav-overlay"></div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fa-solid fa-sparkles"></i> AI Photo Freedom
+                    </div>
+                    <h1 class="hero-title">
+                        Own your memories, <span class="gradient-text">delete the unwanted people</span> from your life and your pictures.
+                    </h1>
+                    <p class="hero-subtitle">
+                        Reclaim your favorite photos without keeping ghosts from your past. ExOut lets you seamlessly erase exes, unwanted bystanders, and photo crashers with one effortless tap.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#try-now" class="btn btn-primary btn-lg">
+                            <i class="fa-solid fa-bolt"></i> Try ExOut Now
+                        </a>
+                        <a href="#about" class="btn btn-secondary btn-lg">
+                            <i class="fa-solid fa-circle-info"></i> Learn More
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">2.5M+</span>
+                            <span class="stat-label">Photos Restored</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">99.8%</span>
+                            <span class="stat-label">Seamless Blend</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Privacy First</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <div class="hero-card-glow"></div>
+                    <div class="hero-image-card">
+                        <div class="image-frame">
+                            <img src="https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=1200&q=80" alt="Majestic Tiger" class="tiger-img">
+                            <div class="image-overlay-badge">
+                                <i class="fa-solid fa-shield-cat"></i> Fierce & Unfiltered
+                            </div>
+                            <div class="scan-effect"></div>
+                        </div>
+                        <div class="hero-card-caption">
+                            <div class="caption-icon"><i class="fa-solid fa-circle-check"></i></div>
+                            <div>
+                                <p class="caption-title">Unmatched Precision</p>
+                                <p class="caption-desc">Focus purely on what matters in your frame.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us & Software Explanation Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">ABOUT EXOUT</span>
+                    <h2 class="section-title">Your Life, Your Visual History</h2>
+                    <p class="section-description">
+                        Life is full of changes, but brilliant memories shouldn't be discarded just because someone in them no longer belongs in your story. ExOut combines generative neural networks with intuitive edge detection to clean your gallery cleanly and instantly.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon icon-purple">
+                            <i class="fa-solid fa-user-slash"></i>
+                        </div>
+                        <h3>Smart Person Erase</h3>
+                        <p>Highlight any person—an ex, a photobomber, or a stranger in the background. ExOut intelligently detects body outlines and removes them in seconds.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon icon-blue">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                        <h3>Neural Inpainting</h3>
+                        <p>Our context-aware neural engine recreates complex backgrounds like ocean waves, foliage, geometric tiles, and crowds seamlessly behind deleted subjects.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon icon-amber">
+                            <i class="fa-solid fa-user-shield"></i>
+                        </div>
+                        <h3>Local Privacy Protection</h3>
+                        <p>Your privacy is non-negotiable. Images can be processed directly on your device with enterprise-grade encryption. We never store or sell your personal photos.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon icon-green">
+                            <i class="fa-solid fa-wand-magic"></i>
+                        </div>
+                        <h3>HD Quality Export</h3>
+                        <p>No compression penalties or loss of color depth. Export full high-resolution JPEGs and PNGs ready for printing, social sharing, or framing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Software Demo Section -->
+        <section id="try-now" class="try-section">
+            <div class="container">
+                <div class="try-card">
+                    <div class="try-content">
+                        <span class="section-tag">INTERACTIVE PREVIEW</span>
+                        <h2 class="section-title">Experience ExOut Magic</h2>
+                        <p>Click below to see how easy it is to remove unwanted subjects from your memories.</p>
+                        
+                        <div class="demo-controls">
+                            <button id="toggleRemoveBtn" class="btn btn-primary btn-lg">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> <span id="demoBtnText">Remove Unwanted Person</span>
+                            </button>
+                            <button id="resetDemoBtn" class="btn btn-outline btn-lg">
+                                <i class="fa-solid fa-rotate-left"></i> Reset Photo
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="demo-preview-container">
+                        <div class="demo-photo-frame" id="demoPhotoFrame">
+                            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80" alt="Friends laughing" class="demo-bg-img">
+                            
+                            <!-- Person tag to remove -->
+                            <div class="target-person-wrapper" id="targetPerson">
+                                <div class="target-person-box">
+                                    <span class="target-tag"><i class="fa-solid fa-xmark"></i> Unwanted Ex</span>
+                                </div>
+                            </div>
+
+                            <div class="magic-sparkle-layer" id="sparkleLayer">
+                                <i class="fa-solid fa-sparkles sparkle-1"></i>
+                                <i class="fa-solid fa-sparkles sparkle-2"></i>
+                                <i class="fa-solid fa-sparkles sparkle-3"></i>
+                            </div>
+
+                            <div class="demo-status-badge" id="demoStatus">
+                                Original Photo
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subscriber Form & Live List Section -->
+        <section id="subscribe" class="subscribe-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">JOIN THE COMMUNITY</span>
+                    <h2 class="section-title">Become an ExOut Insider</h2>
+                    <p class="section-description">
+                        Subscribe now to get early access to new AI editing features, exclusive photo tips, and priority queue processing.
+                    </p>
+                </div>
+
+                <div class="subscribe-wrapper">
+                    <!-- Subscription Form -->
+                    <div class="subscribe-form-card">
+                        <h3><i class="fa-solid fa-paper-plane highlight"></i> Add Yourself to Our Subscriber List</h3>
+                        <p class="form-subtext">Join thousands who have reclaimed their photo memories.</p>
+                        
+                        <form id="subscriberForm" class="subscriber-form">
+                            <div class="form-group">
+                                <label for="subscriberName">Your Full Name</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-user input-icon"></i>
+                                    <input type="text" id="subscriberName" placeholder="e.g. Jordan Miller" required autocomplete="name">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subscriberEmail">Email Address (Optional)</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-envelope input-icon"></i>
+                                    <input type="email" id="subscriberEmail" placeholder="jordan@example.com" autocomplete="email">
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full btn-lg">
+                                <i class="fa-solid fa-user-plus"></i> Subscribe & Join List
+                            </button>
+                        </form>
+
+                        <div id="formSuccessMessage" class="alert-success hidden">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <strong>Success!</strong> You are now on the official ExOut subscriber list!
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Live Subscribers List Display -->
+                    <div class="subscribers-list-card">
+                        <div class="list-header">
+                            <div>
+                                <h3><i class="fa-solid fa-users highlight"></i> Active Subscribers</h3>
+                                <p class="list-subtext">Real people regaining control of their photo galleries.</p>
+                            </div>
+                            <div class="subscribers-counter">
+                                <span id="subscriberCount" class="counter-number">0</span>
+                                <span class="counter-label">Subscribers</span>
+                            </div>
+                        </div>
+
+                        <div id="subscribersList" class="subscribers-grid">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                    <span class="logo-text">Ex<span class="highlight">Out</span></span>
+                </a>
+                <p class="footer-desc">
+                    Own your memories, delete the unwanted people from your life and your pictures.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#try-now">Try Now</a></li>
+                    <li><a href="#subscribe">Subscribe</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h4>Follow ExOut</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom text-center">
+            <p>&copy; <span id="currentYear"></span> ExOut Inc. All rights reserved. Designed for photo clarity and privacy.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
